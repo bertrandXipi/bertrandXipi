@@ -52,6 +52,7 @@ publicly as I scale up.
 | [**Xipirons Immo**](https://github.com/bertrandXipi/xipirons-immo) | 3D studios for land plots, built on French cadastral data. |
 | [**isometric-pyrenees**](https://github.com/bertrandXipi/isometric-pyrenees) · [live](https://bertrandxipi.github.io/isometric-pyrenees/) | SimCity-2000-style isometric map from open IGN data, rendered in three.js. |
 | [**scot-pays-basque-map**](https://github.com/bertrandXipi/scot-pays-basque-map) · [live](https://bertrandxipi.github.io/scot-pays-basque-map/) | Open-data map of 166 municipalities for elected officials: indicators, 366 indexed deliberations. |
+| [**aop-cheese-areas-map**](https://github.com/bertrandXipi/aop-cheese-areas-map) · [live](https://bertrandxipi.github.io/aop-cheese-areas-map/) | The 47 AOP cheese areas of France from official INAO data: reproducible pipeline, GeoJSON, MapLibre map without API key. |
 
 #### Stack
 PHP / PrestaShop · Shopify / Liquid · Python · JavaScript / TypeScript · Rust · WebGL, Three.js, MapLibre, deck.gl ·
