@@ -16,7 +16,6 @@ publicly as I scale up.
 | Project | |
 |---|---|
 | [**ecommerce-agent-playbook**](https://github.com/bertrandXipi/ecommerce-agent-playbook) | 13 battle-tested agent skills for PrestaShop and Shopify: safe live deploys, replayable 1.7 → 9 migrations, go-live nights with automatic rollback, read-only audits, speed, comparable mockups, art directions, catalogue-scale photo direction. |
-| [**freepik-automator**](https://github.com/bertrandXipi/freepik-automator) | Chrome extension + API driving an AI image/video canvas to produce catalogue visuals at scale. |
 
 #### Agents and tooling
 | Project | |
@@ -39,4 +38,4 @@ publicly as I scale up.
 PHP / PrestaShop · Shopify / Liquid · Python · JavaScript / TypeScript · Rust · WebGL, Three.js, MapLibre, deck.gl ·
 MCP · Claude Code, Grok, Gemini
 
-[xipirons.fr](https://xipirons.fr)
+[xipirons.fr](https://xipirons.fr/en) · portfolio and client work
